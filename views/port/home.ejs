@@ -1,0 +1,205 @@
+<%- include('../partials/nav') %>
+
+<main class="min-h-screen overflow-hidden bg-[#050914] text-slate-100 selection:bg-blue-500/30 pt-8">
+    <section class="relative isolate overflow-hidden bg-linear-to-br from-[#07152f] via-[#050914] to-[#101b3d]">
+        <div class="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-blue-600/20 blur-3xl"></div>
+        <div class="pointer-events-none absolute -right-32 top-64 h-96 w-96 rounded-full bg-indigo-500/20 blur-3xl"></div>
+        <div class="pointer-events-none absolute inset-0 opacity-[0.08]" style="background-image:linear-gradient(rgba(148,163,184,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.35) 1px,transparent 1px);background-size:48px 48px;"></div>
+
+        <div class="relative mx-auto max-w-7xl px-5 pb-24 pt-28 sm:px-8 lg:px-12 lg:pb-32 lg:pt-36">
+            <div class="flex flex-col items-center justify-center gap-5 text-center sm:flex-row sm:gap-7 sm:text-left">
+                <div class="relative shrink-0">
+                    <div class="absolute -inset-3 rounded-4xl bg-blue-500/20 blur-xl"></div>
+                    <img src="media/logo.png" alt="JoshuaDavid logo" class="relative h-20 w-20 rounded-3xl border border-white/15 bg-white/5 object-contain p-2 shadow-2xl sm:h-24 sm:w-24">
+                </div>
+                <div>
+                    <p class="mb-2 text-xs font-bold uppercase tracking-[0.38em] text-blue-300">Personal portfolio</p>
+                    <p class="text-4xl font-black tracking-tight text-white sm:text-6xl">Joshua<span class="text-blue-400">David</span></p>
+                    <p class="mt-2 text-sm tracking-[0.18em] text-slate-400 sm:text-base">BUILDING DIGITAL EXPERIENCES</p>
+                </div>
+            </div>
+
+            <div class="reveal mx-auto mt-20 max-w-5xl translate-y-20 text-center opacity-0 transition-all duration-1000 ease-out">
+                <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-blue-400/25 bg-blue-400/10 px-4 py-2 text-xs font-semibold tracking-wide text-blue-200">
+                    <span class="h-2 w-2 animate-pulse rounded-full bg-emerald-400"></span>
+                    Welcome — glad you're here
+                </div>
+                <h1 class="text-5xl font-black leading-[1.05] tracking-tight text-white sm:text-7xl lg:text-8xl">Welcome to My <span class="bg-gradient-to-r from-blue-300 via-blue-500 to-indigo-400 bg-clip-text text-transparent">Portfolio.</span></h1>
+                <p class="mx-auto mt-7 max-w-2xl text-base leading-8 text-slate-300 sm:text-xl">Explore my projects, services, and more. Discover how thoughtful design and modern technology can turn ideas into useful digital experiences.</p>
+                <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+                    <a href="/services/" class="group inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-2xl bg-blue-600 px-8 py-4 text-base font-bold text-white shadow-xl shadow-blue-950/50 transition duration-300 hover:-translate-y-1 hover:bg-blue-500 hover:shadow-blue-500/25 sm:w-auto">
+                        View my Works <i class="fa-solid fa-arrow-up-right-from-square transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"></i>
+                    </a>
+                    <a href="/about/" class="inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-2xl border border-white/15 bg-white/[0.04] px-8 py-4 text-base font-bold text-white transition duration-300 hover:-translate-y-1 hover:border-blue-400/60 hover:bg-blue-500/10 sm:w-auto">
+                        Contact Me <i class="fa-regular fa-paper-plane"></i>
+                    </a>
+                </div>
+                <div class="mt-14 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs font-medium uppercase tracking-[0.2em] text-slate-500">
+                    <span><i class="fa-solid fa-code mr-2 text-blue-400"></i>Development</span>
+                    <span><i class="fa-solid fa-layer-group mr-2 text-blue-400"></i>Design</span>
+                    <span><i class="fa-solid fa-lightbulb mr-2 text-blue-400"></i>Innovation</span>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 h-px w-full bg-linear-to-r from-transparent via-blue-400/50 to-transparent"></div>
+    </section>
+
+    <!-- PROFILE AND CONTACT -->
+    <section class="relative mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
+        <div class="mb-12 max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-[0.35em] text-blue-400">Get to know me</p>
+            <h2 class="mt-4 text-3xl font-black tracking-tight text-white sm:text-5xl">A little about <span class="text-blue-400">me.</span></h2>
+            <p class="mt-4 leading-7 text-slate-400">Connect with me through any of the platforms below. I'm always open to meaningful conversations, collaborations, and new opportunities.</p>
+        </div>
+
+        <div class="grid items-stretch gap-7 lg:grid-cols-[0.9fr_1.1fr]">
+            <div class="relative min-h-[420px] overflow-hidden rounded-[2rem] border border-white/10 bg-gradient-to-br from-blue-950 to-slate-900 p-5 shadow-2xl shadow-black/30 sm:min-h-[540px]">
+                <div class="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-blue-500/20 blur-3xl"></div>
+                <div class="absolute bottom-0 left-0 h-48 w-full bg-gradient-to-t from-blue-950/90 to-transparent"></div>
+                <img src="media/mee.png" alt="Joshua David" class="relative z-10 h-full min-h-[390px] w-full rounded-[1.5rem] object-cover object-center sm:min-h-[500px]">
+                <div class="absolute bottom-9 left-9 z-20">
+                    <p class="text-xs font-bold uppercase tracking-[0.3em] text-blue-200">The person behind the work</p>
+                    <p class="mt-2 text-3xl font-black text-white">Joshua David</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col justify-center rounded-[2rem] border border-white/10 bg-white/[0.035] p-6 shadow-2xl shadow-black/20 backdrop-blur sm:p-9">
+                <div class="mb-7">
+                    <p class="text-xs font-bold uppercase tracking-[0.3em] text-blue-400">Let's connect</p>
+                    <h3 class="mt-3 text-2xl font-bold text-white sm:text-3xl">Find me online</h3>
+                    <p class="mt-2 text-sm leading-6 text-slate-400">Choose your preferred platform and reach out.</p>
+                </div>
+                <div class="space-y-3">
+                    <a href="https://wa.me/2349068359935" class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-slate-900/70 p-4 transition duration-300 hover:-translate-y-1 hover:border-emerald-400/40 hover:bg-emerald-400/[0.06]">
+                        <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-emerald-400/10 text-2xl text-emerald-400"><i class="fab fa-whatsapp"></i></span>
+                        <span class="min-w-0 flex-1"><span class="block text-xs font-semibold uppercase tracking-wider text-slate-500">WhatsApp</span><span class="mt-1 block break-all font-semibold text-white">09068359935</span></span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-sm text-slate-600 transition group-hover:text-emerald-400"></i>
+                    </a>
+                    <a href="mailto:davidjosh980@gmail.com" class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-slate-900/70 p-4 transition duration-300 hover:-translate-y-1 hover:border-blue-400/40 hover:bg-blue-400/[0.06]">
+                        <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-blue-400/10 text-2xl text-blue-300"><i class="fab fa-google"></i></span>
+                        <span class="min-w-0 flex-1"><span class="block text-xs font-semibold uppercase tracking-wider text-slate-500">Email</span><span class="mt-1 block break-all font-semibold text-white">davidjosh980@gmail.com</span></span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-sm text-slate-600 transition group-hover:text-blue-300"></i>
+                    </a>
+                    <div class="flex items-center gap-4 rounded-2xl border border-white/10 bg-slate-900/70 p-4">
+                        <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-indigo-400/10 text-2xl text-indigo-300"><i class="fab fa-discord"></i></span>
+                        <span class="min-w-0 flex-1"><span class="block text-xs font-semibold uppercase tracking-wider text-slate-500">Discord</span><span class="mt-1 block break-all font-semibold text-white">rickyxr_08</span></span>
+                    </div>
+                    <div class="flex items-center gap-4 rounded-2xl border border-white/10 bg-slate-900/70 p-4">
+                        <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-sky-400/10 text-2xl text-sky-300"><i class="fab fa-linkedin"></i></span>
+                        <span class="min-w-0 flex-1"><span class="block text-xs font-semibold uppercase tracking-wider text-slate-500">LinkedIn</span><span class="mt-1 block break-all font-semibold text-white">davidjosh980</span></span>
+                    </div>
+                    <div class="flex items-center gap-4 rounded-2xl border border-white/10 bg-slate-900/70 p-4">
+                        <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-pink-400/10 text-2xl text-pink-300"><i class="fab fa-tiktok"></i></span>
+                        <span class="min-w-0 flex-1"><span class="block text-xs font-semibold uppercase tracking-wider text-slate-500">TikTok</span><span class="mt-1 block break-all font-semibold text-white">@davidjoshua9292</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="relative overflow-hidden border-y border-white/5 bg-[#080f20] py-20 sm:py-28">
+        <div class="pointer-events-none absolute left-1/2 top-0 h-80 w-80 -translate-x-1/2 rounded-full bg-blue-600/10 blur-3xl"></div>
+        <div class="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+            <div class="mx-auto mb-14 max-w-3xl text-center">
+                <p class="text-xs font-bold uppercase tracking-[0.35em] text-blue-400">What I work with</p>
+                <h2 class="mt-4 text-3xl font-black tracking-tight text-white sm:text-5xl">Technology meets <span class="text-blue-400">creativity.</span></h2>
+                <p class="mt-5 leading-7 text-slate-400">Full Stack Dev — combining front-end craft, back-end functionality, databases, and deployment practices to build complete digital products.</p>
+            </div>
+
+            <div class="grid items-center gap-10 lg:grid-cols-[1fr_1fr]">
+                <div class="relative mx-auto w-full max-w-xl">
+                    <div class="absolute inset-8 rounded-full bg-blue-500/10 blur-3xl"></div>
+                    <img src="media/gpt.png" class="relative mx-auto w-full max-w-lg drop-shadow-[0_25px_60px_rgba(37,99,235,0.16)]" alt="Technology and development illustration">
+                </div>
+                <div class="grid gap-4 sm:grid-cols-2">
+                    <div class="rounded-2xl border border-blue-400/20 bg-blue-400/[0.06] p-6 transition hover:-translate-y-1 hover:border-blue-400/50">
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-blue-300">01 / Front-End</span>
+                        <i class="fa-solid fa-display mt-5 block text-2xl text-blue-300"></i>
+                        <p class="mt-3 text-xl font-bold text-white">TAILWIND</p>
+                        <p class="mt-2 text-sm leading-6 text-slate-400">Building responsive and polished user interfaces.</p>
+                    </div>
+                    <div class="rounded-2xl border border-white/10 bg-white/[0.035] p-6 transition hover:-translate-y-1 hover:border-indigo-400/40">
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-indigo-300">02 / Back-End</span>
+                        <i class="fa-solid fa-server mt-5 block text-2xl text-indigo-300"></i>
+                        <p class="mt-3 text-xl font-bold text-white">EXPRESS &amp; DJANGO</p>
+                        <p class="mt-2 text-sm leading-6 text-slate-400">Creating application logic, APIs, and server-side features.</p>
+                    </div>
+                    <div class="rounded-2xl border border-white/10 bg-white/[0.035] p-6 transition hover:-translate-y-1 hover:border-cyan-400/40">
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-cyan-300">03 / Database</span>
+                        <i class="fa-solid fa-database mt-5 block text-2xl text-cyan-300"></i>
+                        <p class="mt-3 text-xl font-bold text-white">SQL USING POSTGRESQL</p>
+                        <p class="mt-2 text-sm leading-6 text-slate-400">Structuring and managing application data.</p>
+                    </div>
+                    <div class="rounded-2xl border border-white/10 bg-white/[0.035] p-6 transition hover:-translate-y-1 hover:border-violet-400/40">
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-violet-300">04 / Operations</span>
+                        <i class="fa-solid fa-cloud-arrow-up mt-5 block text-2xl text-violet-300"></i>
+                        <p class="mt-3 text-xl font-bold text-white">DevOps Engineering</p>
+                        <p class="mt-2 text-sm leading-6 text-slate-400">Exploring deployment, automation, and reliable delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
+        <div class="mb-12 text-center">
+            <p class="text-xs font-bold uppercase tracking-[0.35em] text-blue-400">How I can help</p>
+            <h2 class="mt-4 text-3xl font-black tracking-tight text-white sm:text-5xl">Available for <span class="text-blue-400">great work.</span></h2>
+            <p class="mx-auto mt-4 max-w-2xl leading-7 text-slate-400">From sharing knowledge to creating digital products, let's turn your next idea into something real.</p>
+        </div>
+
+        <div class="grid gap-5 md:grid-cols-3">
+            <article class="group rounded-[1.75rem] border border-white/10 bg-gradient-to-b from-white/[0.07] to-white/[0.02] p-7 shadow-xl shadow-black/20 transition duration-300 hover:-translate-y-2 hover:border-blue-400/40 sm:p-8">
+                <div class="grid h-14 w-14 place-items-center rounded-2xl bg-blue-500/15 text-2xl text-blue-300 transition group-hover:bg-blue-500 group-hover:text-white"><i class="fa-solid fa-user-plus"></i></div>
+                <p class="mt-7 text-2xl font-bold text-white">Coaching</p>
+                <p class="mt-3 leading-7 text-slate-400">We offer coaching and tutorial classes.</p>
+                <div class="mt-8 h-px w-full bg-gradient-to-r from-blue-400/50 to-transparent"></div>
+                <p class="mt-5 text-xs font-bold uppercase tracking-[0.2em] text-blue-300">Learn and grow</p>
+            </article>
+            <article class="group rounded-[1.75rem] border border-white/10 bg-gradient-to-b from-white/[0.07] to-white/[0.02] p-7 shadow-xl shadow-black/20 transition duration-300 hover:-translate-y-2 hover:border-blue-400/40 sm:p-8">
+                <div class="grid h-14 w-14 place-items-center rounded-2xl bg-blue-500/15 text-2xl text-blue-300 transition group-hover:bg-blue-500 group-hover:text-white"><i class="fa-solid fa-laptop-code"></i></div>
+                <p class="mt-7 text-2xl font-bold text-white">Web programming</p>
+                <p class="mt-3 leading-7 text-slate-400">We design and build beautiful and secure webpages.</p>
+                <div class="mt-8 h-px w-full bg-gradient-to-r from-blue-400/50 to-transparent"></div>
+                <p class="mt-5 text-xs font-bold uppercase tracking-[0.2em] text-blue-300">Design and development</p>
+            </article>
+            <article class="group rounded-[1.75rem] border border-white/10 bg-gradient-to-b from-white/[0.07] to-white/[0.02] p-7 shadow-xl shadow-black/20 transition duration-300 hover:-translate-y-2 hover:border-blue-400/40 sm:p-8">
+                <div class="grid h-14 w-14 place-items-center rounded-2xl bg-blue-500/15 text-2xl text-blue-300 transition group-hover:bg-blue-500 group-hover:text-white"><i class="fa-solid fa-computer"></i></div>
+                <p class="mt-7 text-2xl font-bold text-white">Software Design</p>
+                <p class="mt-3 leading-7 text-slate-400">Develop softwares ranging from apps and more.</p>
+                <div class="mt-8 h-px w-full bg-gradient-to-r from-blue-400/50 to-transparent"></div>
+                <p class="mt-5 text-xs font-bold uppercase tracking-[0.2em] text-blue-300">Ideas into products</p>
+            </article>
+        </div>
+
+        <div class="mt-14 rounded-[2rem] border border-blue-400/20 bg-gradient-to-r from-blue-950/80 via-[#101c3b] to-indigo-950/70 p-8 text-center shadow-2xl shadow-blue-950/30 sm:p-12">
+            <p class="text-xs font-bold uppercase tracking-[0.3em] text-blue-300">Have a project in mind?</p>
+            <h3 class="mx-auto mt-4 max-w-2xl text-2xl font-black text-white sm:text-4xl">Let's create something meaningful together.</h3>
+            <p class="mt-4 text-slate-300">Explore my projects, ask a question, or get in touch to discuss an idea.</p>
+            <a href="/about/" class="mt-8 inline-flex items-center gap-3 rounded-xl bg-white px-7 py-4 font-bold text-blue-950 transition hover:-translate-y-1 hover:bg-blue-100">Contact Me <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <footer class="border-t border-white/10 bg-[#030711] px-5 py-8 text-center text-sm text-slate-500">
+        <p class="font-semibold text-slate-300">JoshuaDavid</p>
+        <p class="mt-2">Portfolio · Development · Design · Technology</p>
+    </footer>
+</main>
+
+<script>
+    const elements = document.querySelectorAll('.reveal');
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-20', 'translate-x-20');
+                entry.target.classList.add('opacity-100', 'translate-y-0', 'translate-x-0');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    elements.forEach(element => observer.observe(element));
+</script>
